@@ -1,4 +1,4 @@
-<p align="center"><img src="assets/banner.png" alt="Lost and Found" width="100%"></p>
+#LOST AND FOUND
 
 <p align="center">
   <img src="https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white">
